@@ -3,6 +3,7 @@ from wechat_scraper.host.utils import *
 import requests
 import re
 import datetime
+import time
 import urllib3
 from urllib.parse import urlparse, parse_qs
 from bs4 import BeautifulSoup
@@ -74,7 +75,7 @@ def get_links(user: UserData, tor = True):
 
 def check_existing(article_detail: ArticleData):
     global DF_ARTICLE
-    return((DF_ARTICLE['title'] == article_detail.title).any())
+    return ((DF_ARTICLE['title'] == article_detail.title) & (DF_ARTICLE['content'] == article_detail.content)).any()
 
 def parse_entry(user: UserData, article_detail: ArticleData, entry, tor = True):
     global OFFSET

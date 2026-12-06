@@ -1,4 +1,4 @@
-from host.virtualbox.param_retriever import setProxy, clearProxy
+from wechat_scraper.virtualbox.param_retriever import setProxy, clearProxy
 import subprocess
 
 setProxy(f'127.0.0.1:8888')

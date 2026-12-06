@@ -109,7 +109,7 @@ def renew_connection(password = 'secret'):
 def refresh(account_name):
     # Move to random location to avoid blocking refresh button
     pyautogui.moveTo(500, 500, duration=0.5)
-    refresh_button = f'fig/{account_name}.png'
+    refresh_button = f'figures/{account_name}.png'
     print(refresh_button)
     try:
         location = pyautogui.locateOnScreen(refresh_button)
